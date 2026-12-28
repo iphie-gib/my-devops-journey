@@ -1,33 +1,54 @@
-# Notes
+# Linux Learning Notes
 
-Add your notes here as you progress through this module.
+## Overview
 
-## Template
+This section documents my Linux learning journey
+as part of my DevOps and Cloud Engineering training.
 
-When creating a new note, you can use this structure:
+It contains theoretical knowledge, practical
+exercises, commands, troubleshooting experience
+and lessons learned.
 
-```markdown
-# Topic Name
+## Topics Covered
 
-## Key Concepts
+- [x] [Linux File Management](file-management.md)
+- [x] [Linux Text Processing](text-processing.md)
+- [x] [Linux Permissions and Bash Scripting](permissions.md)
+- [x] [Linux Vim Text Editor](vim.md)
 
-- Point 1
-- Point 2
+## Practical Labs
 
-## Commands
+- [File Management](../labs/file-management/)
+- [Text Processing](../labs/text-processing/)
+- [File Permissions](../labs/permissions/)
+- [Vim Text Editor](../labs/vim/)
 
-`command` - what it does
+## Environment
 
-## Examples
+- Windows Subsystem for Linux (WSL)
+- Ubuntu
+- Visual Studio Code
+- Bash
+- Git and GitHub
 
-(code examples)
+## Skills Developed
 
-## What I Learned
+- Linux command-line navigation
+- File and directory management
+- Text searching and processing
+- File permissions and access control
+- Basic Bash scripting
+- Vim text editing
+- Troubleshooting and debugging
+- Git version control
+- Technical documentation
 
-(your own summary)
-```
+## Learning Approach
 
-## Your Notes
+Each topic includes key concepts, commands,
+practical examples, lessons learned and links
+to hands-on exercises.
 
-- [ ] Add your first note
-
+My goal is to build practical Linux skills
+that support my progression into DevOps
+and Cloud Engineering.
